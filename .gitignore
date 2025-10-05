@@ -1,0 +1,26 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+
+# Compiled binaries
+/client
+/nm_server
+/ss_server
+
+# Logs
+*.log
+
+# Runtime data / state
+*.db
+ss_logs/
+ss_storage/
+
+# Stale object dir
+nameserver/build/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
